@@ -5,8 +5,8 @@
 | 应用 | 路径 | 地址 |
 |---|---|---|
 | 主页（个人介绍） | `index.html` | https://marvin517.github.io/PrivacyPolicy/ |
-| Kitchen Tower Defense（厨房塔防） | `kitchentowerdefense/` | https://marvin517.github.io/PrivacyPolicy/kitchentowerdefense/ |
-| Kitchen Tower Defense（English） | `kitchentowerdefense/en.html` | https://marvin517.github.io/PrivacyPolicy/kitchentowerdefense/en.html |
+| 萌厨向前冲（Kitchen Tower Defense） | `kitchentowerdefense/` | https://marvin517.github.io/PrivacyPolicy/kitchentowerdefense/ |
+| 萌厨向前冲（English） | `kitchentowerdefense/en.html` | https://marvin517.github.io/PrivacyPolicy/kitchentowerdefense/en.html |
 | Huehive（色巢） | `huehive/` | https://marvin517.github.io/PrivacyPolicy/huehive/ |
 | Huehive（English） | `huehive/en.html` | https://marvin517.github.io/PrivacyPolicy/huehive/en.html |
 | Crazy Brick（狂野砖块） | `crazybrick/` | https://marvin517.github.io/PrivacyPolicy/crazybrick/ |
